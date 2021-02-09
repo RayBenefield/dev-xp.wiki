@@ -1,1 +1,1 @@
-Welcome to the dev-xp wiki!
+Don't expect resources here... I'm using this to help me improve my process publicly. 😉😉😉
