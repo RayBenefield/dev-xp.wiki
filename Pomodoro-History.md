@@ -13,6 +13,10 @@ Feb 16-22, 2021
 
 ![image](https://user-images.githubusercontent.com/6372131/108882214-ffbde780-75b8-11eb-966f-c1850924a96f.png)
 
-Feb 23 - Mar 1st, 2021
+Feb 23 - Mar, 2021
 
 ![image](https://user-images.githubusercontent.com/6372131/109668656-3b5f3100-7b26-11eb-9235-4d24da14b262.png)
+
+Mar 2-9, 2021
+
+![image](https://user-images.githubusercontent.com/6372131/110534965-85bb5180-80d4-11eb-9877-7a8e60d2ae76.png)
